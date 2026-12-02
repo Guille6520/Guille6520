@@ -1,8 +1,8 @@
 ### Hola, soy Guille
 
-AI Engineer en España. Construyo sistemas con LLM que se pueden comprobar: citas verificadas por código, abstención cuando no hay respaldo, evaluaciones con cifras y los fallos publicados junto a los aciertos. Antes, más de diez años en los mercados financieros y seis como jefe de tráfico en logística; varios de estos proyectos salen de ese trabajo.
+Full Stack AI Engineer en España. Construyo sistemas con LLM que se pueden comprobar: citas verificadas por código, abstención cuando no hay respaldo, evaluaciones con cifras y los fallos publicados junto a los aciertos. Antes, más de diez años en los mercados financieros y seis como jefe de tráfico en logística; varios de estos proyectos salen de ese trabajo.
 
-*AI Engineer based in Spain: verifiable LLM systems (RAG, agents, evaluation). Projects are documented in Spanish.*
+* Full Stack AI Engineer based in Spain: verifiable LLM systems (RAG, agents, evaluation). Projects are documented in Spanish.*
 
 **Proyectos**
 
