@@ -1,19 +1,29 @@
-### Hola, soy Guille
+# Guille Blas · AI Engineer
 
-Full Stack AI Engineer en España. Construyo sistemas con LLM que se pueden comprobar: citas verificadas por código, abstención cuando no hay respaldo, evaluaciones con cifras y los fallos publicados junto a los aciertos. Antes, más de diez años en los mercados financieros junto con mi propio negocio con hasta 25 empleados y seis como jefe de tráfico en logística; varios de estos proyectos salen de ese trabajo.
+Construyo asistentes y agentes con LLM cuyas respuestas se pueden comprobar. Vivo en Bizkaia y busco un equipo, en remoto o híbrido, donde llevar IA a producción.
 
-* Full Stack AI Engineer based in Spain: verifiable LLM systems (RAG, agents, evaluation). Projects are documented in Spanish.*
+Antes fui jefe de almacén y de tráfico en logística, comercial y técnico en telecomunicaciones, y he gestionado mi propio negocio con hasta 25 personas. Desde julio de 2026 hago trabajos de IA para empresas, y varios de estos proyectos salen de problemas que viví en esos años.
 
-**Proyectos**
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/guillermo-blas-aizpuru-ab5460426/)
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [bopv-asistente](https://github.com/Guille6520/bopv-asistente) | RAG sobre el Boletín Oficial del País Vasco: cita literal comprobada por código o «No lo encuentro». Evaluado con intervalos de confianza, en castellano y euskera. [Demo](https://guille6520.github.io/bopv-asistente/) | Python, FastAPI, BM25 + embeddings, Vite |
-| [SmallcapHunter](https://github.com/Guille6520/SmallcapHunter) | Dos LLM analizan a ciegas small caps con documentos de la SEC; un verificador de código y un auditor cruzado sellan cada análisis | LangGraph, PostgreSQL + pgvector, Streamlit |
-| [agente-triaje-incidencias-logisticas](https://github.com/Guille6520/agente-triaje-incidencias-logisticas) | Agente que clasifica incidencias de transporte y deja lo delicado a una persona con un `interrupt()` real | LangGraph, FastAPI, PostgreSQL |
-| [agentes-equipo](https://github.com/Guille6520/agentes-equipo) | Tres agentes (Orquestador, Develop, Testing) que se reparten una petición y corrigen hasta que pasan las pruebas | Next.js, Vercel AI SDK, Neon |
-| [seo-auditor](https://github.com/Guille6520/seo-auditor) | Auditor SEO técnico reproducible: 27 comprobaciones en código y una nota que sale siempre igual | Python, CLI |
-| [btc-clef-study](https://github.com/Guille6520/btc-clef-study) | ¿Filtra un modelo de decisión buenas operaciones en BTC? Backtest honesto: de momento, no | Python, DuckDB, Workers AI |
-| [Despacho-ia](https://github.com/Guille6520/Despacho-ia) | RAG jurídico local para un despacho de abogados, con el modelo en el propio equipo | FastAPI, pgvector, Ollama |
+## Tres proyectos para empezar
 
-**Herramientas:** Python, FastAPI, LangGraph, PostgreSQL/pgvector, Ollama, TypeScript/Next.js, Docker, GitHub Actions, pytest.
+### [BOPV Asistente](https://github.com/Guille6520/bopv-asistente)
+Preguntas al Boletín Oficial del País Vasco y responde con la cita exacta, o te dice que no lo encuentra. Acierta 146 de 200 preguntas escritas de forma muy coloquial. En castellano y euskera.
+[Ver la demo](https://guille6520.github.io/bopv-asistente/) · Python, FastAPI, BM25 + embeddings
+
+<a href="https://guille6520.github.io/bopv-asistente/"><img src="https://raw.githubusercontent.com/Guille6520/bopv-asistente/main/web/docs/01-ventanilla-escritorio.png" alt="La Ventanilla, la web del asistente del BOPV" width="600"></a>
+
+### [Triaje de incidencias logísticas](https://github.com/Guille6520/agente-triaje-incidencias-logisticas)
+Gestioné incidencias de transporte a mano durante seis años. Este agente resuelve lo sencillo y se detiene en lo delicado hasta que decide una persona.
+LangGraph, FastAPI, PostgreSQL
+
+### [SmallcapHunter](https://github.com/Guille6520/SmallcapHunter)
+Como inversor quería algo que leyera los informes de la SEC por mí. Dos modelos analizan cada empresa por separado y el código comprueba que cada cita existe.
+LangGraph, PostgreSQL + pgvector, Streamlit
+
+## Otros
+[Equipo de agentes](https://github.com/Guille6520/agentes-equipo) (Next.js) · [RAG jurídico en local](https://github.com/Guille6520/Despacho-ia) · [Estudio de BTC con Clef](https://github.com/Guille6520/btc-clef-study) · [Auditor SEO](https://github.com/Guille6520/seo-auditor)
+
+## In English
+AI Engineer based in the Basque Country, Spain. I build LLM assistants and agents whose answers can be checked: verified citations, human review and measured evaluations. Open to remote or hybrid roles. Project documentation is in Spanish.
