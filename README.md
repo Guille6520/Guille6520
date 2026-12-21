@@ -6,7 +6,11 @@ Antes fui jefe de almacén y de tráfico en logística, comercial y técnico en 
 
 **Contacto:** [LinkedIn](https://www.linkedin.com/in/guillermo-blas-aizpuru-ab5460426/)
 
-## Tres proyectos para empezar
+## Cuatro proyectos para empezar
+
+### [Minicursos con IA y revisión humana](https://github.com/Guille6520/minicursos-ia)
+Le doy un tema y un público, y me devuelve un minicurso de tres lecciones con texto, test, imágenes, narración y vídeo. El curso de ejemplo salió en 3,7 minutos por 0,01 €, con el coste de cada llamada medido, y nada se publica sin que una persona lo apruebe.
+[Ver el curso de ejemplo](https://guille6520.github.io/minicursos-ia/) · Python, Claude, Streamlit, ffmpeg
 
 ### [BOPV Asistente](https://github.com/Guille6520/bopv-asistente)
 Preguntas al Boletín Oficial del País Vasco y responde con la cita exacta, o te dice que no lo encuentra. Acierta 146 de 200 preguntas escritas de forma muy coloquial. En castellano y euskera.
